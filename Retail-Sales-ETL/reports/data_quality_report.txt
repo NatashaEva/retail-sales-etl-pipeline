@@ -1,0 +1,22 @@
+DATA QUALITY REPORT
+==================================================
+
+Total Rows    : 1000
+Total Columns : 9
+
+Missing Values
+Transaction ID      0
+Date                0
+Customer ID         0
+Gender              0
+Age                 0
+Product Category    0
+Quantity            0
+Price per Unit      0
+Total Amount        0
+
+Duplicate Rows           : 0
+Duplicate Transaction ID : 0
+Invalid Quantity         : 0
+Invalid Price            : 0
+Incorrect Total Amount   : 0

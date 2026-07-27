@@ -1,0 +1,21 @@
+2026-07-27 15:06:01,291 - INFO - Extract started
+2026-07-27 15:18:27,731 - INFO - Extract started
+2026-07-27 15:19:21,542 - INFO - Validation started
+2026-07-27 15:19:21,542 - INFO - Validation completed
+2026-07-27 15:19:21,699 - INFO - Load started
+2026-07-27 15:20:06,774 - INFO - Validation started
+2026-07-27 15:20:06,775 - INFO - Validation completed
+2026-07-27 15:20:06,933 - INFO - Extract started
+2026-07-27 15:20:06,936 - INFO - Extract success (1000 rows)
+2026-07-27 15:21:18,958 - INFO - Validation started
+2026-07-27 15:21:18,958 - INFO - Validation completed
+2026-07-27 15:21:19,106 - INFO - Extract started
+2026-07-27 15:21:19,110 - INFO - Extract success (1000 rows)
+2026-07-27 15:21:19,130 - INFO - Load started
+2026-07-27 15:21:19,483 - INFO - 1000 rows loaded into PostgreSQL
+2026-07-27 15:22:29,127 - INFO - Extract started
+2026-07-27 15:22:29,130 - INFO - Extract success (1000 rows)
+2026-07-27 15:22:29,130 - INFO - Validation started
+2026-07-27 15:22:29,135 - INFO - Validation completed
+2026-07-27 15:22:29,163 - INFO - Load started
+2026-07-27 15:22:29,410 - INFO - 1000 rows loaded into PostgreSQL
