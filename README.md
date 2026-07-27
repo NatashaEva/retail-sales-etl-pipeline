@@ -324,5 +324,9 @@ Rows Loaded : 1000
 ```
 
 # 📊 Dataset
-Dataset used: **Retail Sales and Customer Demographics Dataset**
+
+Dataset used: 
+
+**Retail Sales and Customer Demographics Dataset**
+
 Source: https://www.kaggle.com/datasets/mohammadtalib786/retail-sales-dataset
